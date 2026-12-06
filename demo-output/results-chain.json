@@ -1,0 +1,817 @@
+{
+  "title": "TaoCast round \u2014 netuid 675 (testnet)",
+  "netuid": 675,
+  "generated_at": "2026-12-06T08:17:42.364250+00:00",
+  "questions_resolved": 10,
+  "rounds": [
+    {
+      "question_id": "q-fed-jan27",
+      "question_text": "Will the Fed cut rates at its January 2027 meeting?",
+      "category": "makro",
+      "outcome": 1,
+      "consensus": 0.5518,
+      "forecasts": [
+        {
+          "question_id": "q-fed-jan27",
+          "p": 0.5488,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "ef01ed54ad71bc1390d7d4ff2b2d9b75",
+          "commitment": "cd589d60e2b14ccee4fe90026fd5b4ce3d7cfd9ea60db870b03a367100660af6",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-fed-jan27",
+          "p": 0.5573,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "c95e11026fb37976f61c5e5cdd9ad88a",
+          "commitment": "ee7c79c87c80c09cd13041f9110c8830fd3076cf5cf888fc5477798bb7d610e7",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-fed-jan27",
+          "p": 0.5518,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "cfe0790ce8cb7b9ba4a3751b8da6ac88",
+          "commitment": "948f19289188c6868b6e3ade3abca3569e93b26168dc3fa7e38f0a0efccbf5ca",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.5573,
+          "consensus": 0.5518,
+          "brier_reward": 0.80401671,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.004422091905000048,
+          "composite": 0.5528927733810001
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.5518,
+          "consensus": 0.5518,
+          "brier_reward": 0.79911676,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.54955838
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.5488,
+          "consensus": 0.5518,
+          "brier_reward": 0.79641856,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.002389255680000002,
+          "composite": 0.548687131136
+        }
+      ]
+    },
+    {
+      "question_id": "q-btc-45k",
+      "question_text": "Will BTC close the week above $45,000?",
+      "category": "crypto",
+      "outcome": 0,
+      "consensus": 0.4482,
+      "forecasts": [
+        {
+          "question_id": "q-btc-45k",
+          "p": 0.4512,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "b219a83aef631c78828ceddb89c9df4d",
+          "commitment": "e4765ae0d640e04584d85e83942aa969a7f0506f374bc0b2fa4fdc2bacac2fa7",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-btc-45k",
+          "p": 0.4427,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "fe4393325f61bd17de33b52d7da771d9",
+          "commitment": "05a219627e17df8e36d8de1751d7a5e320bac60bb697a39a04044239d71e9dd0",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-btc-45k",
+          "p": 0.4482,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "fdcdb6a44bf1dc99b360e6dfd377c70f",
+          "commitment": "43972219aaec16b3ebb440d11683a9a552dff00799db0ce675e3e15c99d7edcf",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.4427,
+          "consensus": 0.4482,
+          "brier_reward": 0.80401671,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.004422091905000004,
+          "composite": 0.552892773381
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.4482,
+          "consensus": 0.4482,
+          "brier_reward": 0.79911676,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.54955838
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.4512,
+          "consensus": 0.4482,
+          "brier_reward": 0.79641856,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.002389255680000002,
+          "composite": 0.548687131136
+        }
+      ]
+    },
+    {
+      "question_id": "q-eth-1500",
+      "question_text": "Will ETH close December 2026 above $1,500?",
+      "category": "crypto",
+      "outcome": 0,
+      "consensus": 0.3964,
+      "forecasts": [
+        {
+          "question_id": "q-eth-1500",
+          "p": 0.4024,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.40, momentum=0.40 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.40)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "b61d7e732e39cfed58405d86cd70acf7",
+          "commitment": "742f2e483e3fb7550552a2e176e5976ddb1d47cd815e44d2decd77b08b0dd446",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-eth-1500",
+          "p": 0.3853,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.40, momentum=0.40 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.40)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "c696185ac871d82b3506cdc7c5543517",
+          "commitment": "6e43aae567f85375603603bee4f972ea34b881fdc979f7f777fae47acd5bea26",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-eth-1500",
+          "p": 0.3964,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.40, momentum=0.40 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.40)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "3dae90356fd882b76ef685ac5605f6e6",
+          "commitment": "a47db40846a7e569c51c745dc35657ddf6b124c46caba8083d1d6fd329e2295d",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.3853,
+          "consensus": 0.3964,
+          "brier_reward": 0.85154391,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.009452137400999998,
+          "composite": 0.5776623824802
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.3964,
+          "consensus": 0.3964,
+          "brier_reward": 0.84286704,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.57143352
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.4024,
+          "consensus": 0.3964,
+          "brier_reward": 0.8380742400000001,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.005028445440000005,
+          "composite": 0.5700428090880001
+        }
+      ]
+    },
+    {
+      "question_id": "q-spacex-starship",
+      "question_text": "Will SpaceX fly Starship to orbit before 31 Jan 2027?",
+      "category": "milestone",
+      "outcome": 1,
+      "consensus": 0.6036,
+      "forecasts": [
+        {
+          "question_id": "q-spacex-starship",
+          "p": 0.5976,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.60, momentum=0.60 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.60)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "38e140349c1a73cbb23866e9f49969dc",
+          "commitment": "74773b61a7b9b6810df6465d0be1a5bcf4231a3b8a3f93c08b1df7541607adb7",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-spacex-starship",
+          "p": 0.6147,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.60, momentum=0.60 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.60)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "f592724ebe2a5d05d073431a63e73169",
+          "commitment": "6a4c5891ce4996a38460e80bf34fa9f8fa755e0090926d9bf4080657ee30f097",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-spacex-starship",
+          "p": 0.6036,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.60, momentum=0.60 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.60)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "ea593642927f1933afb1b1e70ed60b02",
+          "commitment": "50333b72d43aac685eb63e9693eff75f22c011ae0752a317bae70c86fc2758c0",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.6147,
+          "consensus": 0.6036,
+          "brier_reward": 0.85154391,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.009452137400999998,
+          "composite": 0.5776623824802
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.6036,
+          "consensus": 0.6036,
+          "brier_reward": 0.84286704,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.57143352
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.5976,
+          "consensus": 0.6036,
+          "brier_reward": 0.8380742400000001,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.005028445440000005,
+          "composite": 0.5700428090880001
+        }
+      ]
+    },
+    {
+      "question_id": "q-ai-agent-bounty",
+      "question_text": "Will an AI agent win a public bug bounty >$10k before 31 Jan 2027?",
+      "category": "AI/teknologi",
+      "outcome": 0,
+      "consensus": 0.3446,
+      "forecasts": [
+        {
+          "question_id": "q-ai-agent-bounty",
+          "p": 0.3536,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "b485a61197ef6b3f9dd1ae64d21b51c2",
+          "commitment": "82f9d2709f9208646ca7b249cfb433d763fafe0081232413a42a625a52582b9b",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-ai-agent-bounty",
+          "p": 0.328,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "90368552ac112b7b4a22e2661495e1cc",
+          "commitment": "612f97aafd6b33613484dfc8b824090ac4d809e625632915f5e202cc18318b87",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-ai-agent-bounty",
+          "p": 0.3446,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "9e8647b2a898d097145ce4f20b680540",
+          "commitment": "d51868c4584a1ee9594beedc721a075a87bf084f9b43d6691f889a01ae8fd4d9",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.328,
+          "consensus": 0.3446,
+          "brier_reward": 0.892416,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.014814105600000004,
+          "composite": 0.59917082112
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.3446,
+          "consensus": 0.3446,
+          "brier_reward": 0.88125084,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.59062542
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.3536,
+          "consensus": 0.3446,
+          "brier_reward": 0.87496704,
+          "calibration_reward": 0.5,
+          "uniqueness_bonus": 0.007874703360000007,
+          "composite": 0.5890584606720001
+        }
+      ]
+    },
+    {
+      "question_id": "q-sol-100",
+      "question_text": "Will SOL close December 2026 above $100?",
+      "category": "crypto",
+      "outcome": 0,
+      "consensus": 0.3446,
+      "forecasts": [
+        {
+          "question_id": "q-sol-100",
+          "p": 0.3536,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "a20ad8ee98c55f7e65bacd4df0c6a34f",
+          "commitment": "063c9acfb7347aa9588107db548c481669c8ebc22618e28b35563ed46ada512b",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-sol-100",
+          "p": 0.328,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "cb4e3c9e0134c48b1b2f6f29a2d866cd",
+          "commitment": "bf78f18e30dc00ddaad589b58f1403597078425934d0eaa724bacea7fa8a49d0",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-sol-100",
+          "p": 0.3446,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.35, momentum=0.35 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.35)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "c6ea22eaa5c8c014897633853bfb2160",
+          "commitment": "e1ded1be9b071cb4f21103cb02c20c0cb8b3a7a5be3bc83587b690386299a5ee",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.328,
+          "consensus": 0.3446,
+          "brier_reward": 0.892416,
+          "calibration_reward": 0.6032,
+          "uniqueness_bonus": 0.014814105600000004,
+          "composite": 0.63013082112
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.3446,
+          "consensus": 0.3446,
+          "brier_reward": 0.88125084,
+          "calibration_reward": 0.59324,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.61859742
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.3536,
+          "consensus": 0.3446,
+          "brier_reward": 0.87496704,
+          "calibration_reward": 0.5878399999999999,
+          "uniqueness_bonus": 0.007874703360000007,
+          "composite": 0.615410460672
+        }
+      ]
+    },
+    {
+      "question_id": "q-gold-4500",
+      "question_text": "Will gold close 2026 above $4,500/oz?",
+      "category": "makro",
+      "outcome": 1,
+      "consensus": 0.5518,
+      "forecasts": [
+        {
+          "question_id": "q-gold-4500",
+          "p": 0.5488,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "6db82f4c67126476326e242df237fddd",
+          "commitment": "c2eebcc5909a03c33c32db72f7e880f83d085fbd9935f49886adc9a83b8d9dd3",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-gold-4500",
+          "p": 0.5573,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "85065fbbdbec24b55dfcdfc73782b04c",
+          "commitment": "2fb76476c5e9c33b387f5cc95b77e157e93a4bd4bac3dbd2b1969b5efaf2aa4d",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-gold-4500",
+          "p": 0.5518,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.55, momentum=0.55 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.55)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "4940c7c34585623c37b8af634d1029e9",
+          "commitment": "4cb385181b5c929d30aa252474e8279c5b0955d6a196f17f484f153b3bd7cc50",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.5573,
+          "consensus": 0.5518,
+          "brier_reward": 0.80401671,
+          "calibration_reward": 0.6146666666666667,
+          "uniqueness_bonus": 0.004422091905000048,
+          "composite": 0.587292773381
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.5518,
+          "consensus": 0.5518,
+          "brier_reward": 0.79911676,
+          "calibration_reward": 0.6036000000000001,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.58063838
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.5488,
+          "consensus": 0.5518,
+          "brier_reward": 0.79641856,
+          "calibration_reward": 0.5976,
+          "uniqueness_bonus": 0.002389255680000002,
+          "composite": 0.577967131136
+        }
+      ]
+    },
+    {
+      "question_id": "q-doge-050",
+      "question_text": "Will DOGE close January 2027 above $0.50?",
+      "category": "crypto",
+      "outcome": 0,
+      "consensus": 0.2409,
+      "forecasts": [
+        {
+          "question_id": "q-doge-050",
+          "p": 0.2559,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.25, momentum=0.25 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.25)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "dfaa9e35b8517486c7901dab4d7cf4a7",
+          "commitment": "0eb66798a83b926a63e2447f71d70a2c9bcea06c9206b1d84ced948fbcbc3d26",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-doge-050",
+          "p": 0.2133,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.25, momentum=0.25 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.25)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "98058f490be9507e91f282919459ffd4",
+          "commitment": "a13bd817566832e44c26781b1b57fcdd149f76fd678d2cd903d7415e219c8c6c",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-doge-050",
+          "p": 0.2409,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.25, momentum=0.25 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.25)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "c02e6d7e70db2312120f78e634e9479d",
+          "commitment": "ed1aec8a4e80650482c0325f516bcacf5ed44086db7487c6e7a8cab18aeb8ee7",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.2133,
+          "consensus": 0.2409,
+          "brier_reward": 0.95450311,
+          "calibration_reward": 0.6064714285714286,
+          "uniqueness_bonus": 0.02634428583600001,
+          "composite": 0.6644618407386286
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.2409,
+          "consensus": 0.2409,
+          "brier_reward": 0.94196719,
+          "calibration_reward": 0.5962000000000001,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.649843595
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.2559,
+          "consensus": 0.2409,
+          "brier_reward": 0.9345151899999999,
+          "calibration_reward": 0.5906285714285715,
+          "uniqueness_bonus": 0.014017727850000012,
+          "composite": 0.6472497119985714
+        }
+      ]
+    },
+    {
+      "question_id": "q-us-unemp-40",
+      "question_text": "Will the US unemployment rate fall below 4.0% in January 2027?",
+      "category": "makro",
+      "outcome": 1,
+      "consensus": 0.4482,
+      "forecasts": [
+        {
+          "question_id": "q-us-unemp-40",
+          "p": 0.4512,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "4d7ff201b825fc33dcf562050478739c",
+          "commitment": "3649bd7c85fefdfbdd97650c483bbb8937692755a2a39349a31e05360bd83b10",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-us-unemp-40",
+          "p": 0.4427,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "169431ef7ec716a819e4ff0a41705ef8",
+          "commitment": "d5ed44487b798d066501fdedd833123ab8ef80a543c09137b8a2c79ee77c17d4",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-us-unemp-40",
+          "p": 0.4482,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.45, momentum=0.45 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.45)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "1cabc0d0d8e0afb5af6c58907a6af600",
+          "commitment": "586089df25964b7d43ba1a168c0e995c964f989eaee3ad608d0f6f34b764e6c3",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.4427,
+          "consensus": 0.4482,
+          "brier_reward": 0.6894167099999999,
+          "calibration_reward": 0.629,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.533408355
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.4482,
+          "consensus": 0.4482,
+          "brier_reward": 0.6955167599999998,
+          "calibration_reward": 0.6165625,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.5327271299999999
+        },
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.4512,
+          "consensus": 0.4482,
+          "brier_reward": 0.6988185600000001,
+          "calibration_reward": 0.6098124999999999,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.53235303
+        }
+      ]
+    },
+    {
+      "question_id": "q-nvidia-70b",
+      "question_text": "Will NVIDIA report quarterly revenue above $70B in its next earnings?",
+      "category": "AI/teknologi",
+      "outcome": 1,
+      "consensus": 0.5,
+      "forecasts": [
+        {
+          "question_id": "q-nvidia-70b",
+          "p": 0.5,
+          "confidence": 0.56,
+          "rationale": "ensemble w_base=0.56 w_mom=0.44 conviction=0.98; base=0.50, momentum=0.50 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.50)",
+          "model": "ensemble",
+          "hotkey": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "salt": "da3725b7c89f23ad8a387129c37c1889",
+          "commitment": "7772596efb008254ef1e1f959739fbdc39b71204fb5ad70c55f9b78023d6e1cd",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11"
+        },
+        {
+          "question_id": "q-nvidia-70b",
+          "p": 0.5,
+          "confidence": 0.54,
+          "rationale": "ensemble w_base=0.42 w_mom=0.58 conviction=1.15; base=0.50, momentum=0.50 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.50)",
+          "model": "ensemble",
+          "hotkey": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "salt": "779729416f406b3ab0f159f8eb4b72b4",
+          "commitment": "722c5fd4ca91ffddf6a9ad7b12c0eb06b540fd2c94d4c6cb1e2015cfbcec5124",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe"
+        },
+        {
+          "question_id": "q-nvidia-70b",
+          "p": 0.5,
+          "confidence": 0.55,
+          "rationale": "ensemble w_base=0.51 w_mom=0.49 conviction=1.04; base=0.50, momentum=0.50 (momentum fetch failed (HTTP Error 451: ); fell back to base rate 0.50)",
+          "model": "ensemble",
+          "hotkey": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "salt": "fdf3b0cbdb10861a87d6cd36e35be025",
+          "commitment": "83c8f7cc779b523297821f85060bf45858df33db9efe302046c73bc68b8add12",
+          "caller": "5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH",
+          "verified": true,
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6"
+        }
+      ],
+      "rows": [
+        {
+          "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+          "p": 0.5,
+          "consensus": 0.5,
+          "brier_reward": 0.75,
+          "calibration_reward": 0.7141444444444445,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.5892433333333333
+        },
+        {
+          "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+          "p": 0.5,
+          "consensus": 0.5,
+          "brier_reward": 0.75,
+          "calibration_reward": 0.7066777777777777,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.5870033333333333
+        },
+        {
+          "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+          "p": 0.5,
+          "consensus": 0.5,
+          "brier_reward": 0.75,
+          "calibration_reward": 0.6974555555555555,
+          "uniqueness_bonus": 0.0,
+          "composite": 0.5842366666666666
+        }
+      ]
+    }
+  ],
+  "leaderboard": [
+    {
+      "miner": "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe",
+      "composite": 0.5862578256415362,
+      "brier_reward": 0.829388977,
+      "calibration_reward": 0.5660015873015872,
+      "uniqueness_bonus": 0.008814304755300012,
+      "forecasts": 10
+    },
+    {
+      "miner": "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6",
+      "composite": 0.5798652411666667,
+      "brier_reward": 0.823306999,
+      "calibration_reward": 0.5607058055555556,
+      "uniqueness_bonus": 0.0,
+      "forecasts": 10
+    },
+    {
+      "miner": "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11",
+      "composite": 0.5788742008259905,
+      "brier_reward": 0.8198671990000002,
+      "calibration_reward": 0.5600025515873016,
+      "uniqueness_bonus": 0.004699179249000004,
+      "forecasts": 10
+    }
+  ],
+  "weights": {
+    "5GRi8mKDRatNMuDc1zJwwqb47VeKdWuCXoqRjutQHUHxYKHe": 22018,
+    "5CfjqLShDGfpb9iEjKA2zf1K33mRHqnkhqGeTuuTKgJw2Qo6": 21777,
+    "5EbeY11aRiz2ouNSSYngz2N9BizQG81Xr6yczX9PdJkKcQ11": 21740
+  },
+  "onchain": {
+    "uids": {
+      "2": 0.5862578256415362,
+      "3": 0.5798652411666667,
+      "1": 0.5788742008259905
+    },
+    "result": "ExtrinsicResult(success=True, message='Success', block_hash='0x77d5ffa371f2734a92136a85ae78ffecce9e1249e30e1d9292777275b85aba68', extrinsic_id='8600232-0006', explorer_url=None, fee=\u03c40.000000000, events=[{'phase': 'ApplyExtrinsic', 'extrinsic_idx': 6, 'event': {'event_index': '076c', 'module_id': 'SubtensorModule', 'event_id': 'TimelockedWeightsCommitted', 'attributes': ('5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH', 675, '0x2a6cb6a57b9312a3143e480308253510aea03cb7be14fb4aaf081a92329f3a68', 34581962)}, 'event_index': 7, 'module_id': 'SubtensorModule', 'event_id': 'TimelockedWeightsCommitted', 'attributes': ('5CVAvnsbu5SaYD8PuEGMhrdNJ7rMaYu9ZKzasmJMhSXFWpXH', 675, '0x2a6cb6a57b9312a3143e480308253510aea03cb7be14fb4aaf081a92329f3a68', 34581962), 'topics': []}, {'phase': 'ApplyExtrinsic', 'extrinsic_idx': 6, 'event': {'event_index': '0600', 'module_id': 'TransactionPayment', 'event_id': 'TransactionFeePaid', 'attributes': {'who': '5C5jF2L5No4zFTL9ka9FF8v9Saapmx1Pc6F7kNkC79kcxwkK', 'actual_fee': 0, 'tip': 0}}, 'event_index': 6, 'module_id': 'TransactionPayment', 'event_id': 'TransactionFeePaid', 'attributes': {'who': '5C5jF2L5No4zFTL9ka9FF8v9Saapmx1Pc6F7kNkC79kcxwkK', 'actual_fee': 0, 'tip': 0}, 'topics': []}, {'phase': 'ApplyExtrinsic', 'extrinsic_idx': 6, 'event': {'event_index': '0000', 'module_id': 'System', 'event_id': 'ExtrinsicSuccess', 'attributes': {'dispatch_info': {'weight': {'ref_time': 1652216000, 'proof_size': 56809}, 'class': 'Normal', 'pays_fee': 'No'}}}, 'event_index': 0, 'module_id': 'System', 'event_id': 'ExtrinsicSuccess', 'attributes': {'dispatch_info': {'weight': {'ref_time': 1652216000, 'proof_size': 56809}, 'class': 'Normal', 'pays_fee': 'No'}}, 'topics': []}], error=None, data={'reveal_round': 34581962})"
+  }
+}

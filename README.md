@@ -65,29 +65,47 @@ python scripts/local_demo.py
 python -m unittest discover -s tests -v
 ```
 
-## Status (week 1 — feasibility, 6 Dec 2026)
+## Status (week 2–3 — build, 6 Dec 2026)
 
-- ✅ Bittensor 11.3.8 connects to testnet from this VM (block ~8,598,5xx)
-- ✅ Hotkey-signed HTTP round-trip verified (tampered request -> 401)
-- ✅ Subnet registration cost on testnet: **τ1.0** (live chain read)
-- ✅ Testnet has 675 subnets (netuids 0–674)
-- ⏳ **Test TAO not yet funded** (coldkey balance τ0): Taoswap open faucet
-  needs a Turnstile solve in a browser (1 τ/day); wallet mode needs 0.1
-  mainnet TAO (not available); Discord `#testnet-faucet` is the fallback.
-  Registration needs ~τ1 + a small carrier fee, so the plan is 2 daily
-  claims or one Discord grant.
-- ⚠️ This VM has no public IP (CGNAT) and no Docker, so miners/validator
-  run on one host (127.0.0.1) and the dev loop runs against live testnet,
-  not a localnet. The subnet itself is still registered live on testnet.
+- ✅ Subnet **registered + STARTED on testnet: NetUID 675** (`btcli hparams start`,
+  extrinsic 8600175-0008, fee τ0.000172344). Activation delay turned out to
+  be **0 blocks** — the ~1-week estimate was wrong; `check-start` showed it
+  was startable immediately.
+- ✅ **4 neurons**: validator uid 0 + miner1 uid 1, miner2 uid 2, miner3 uid 3
+  (burn τ0.0588 / τ0.0735 / τ0.0919). Axons served on-chain for all four
+  (ports 8090–8093, blocks 8600217–8600226).
+- ✅ **Yuma weights submitted on-chain** via `bt.set_weights` (commit-reveal,
+  timelocked): extrinsic 8600232-0006, weights {uid 2: 0.586, uid 3: 0.580,
+  uid 1: 0.579}. The commit auto-reveals at drand round 34581962
+  (~17:27 WITA 6 Dec); weights appear in `Weights` storage only after that.
+- ✅ **v0.2.0 code**: real ensemble forecasting models (base rate + Binance
+  momentum), resolution oracle (live Binance closes + manual with ≥2 sources),
+  commit-reveal forecast protocol, on-chain weight setting, static HTML
+  dashboard. **51/51 unit tests pass**; `python scripts/local_demo.py` runs
+  the full loop (10 questions, all reveals verified, weights sum 65535).
+- ⚠️ **Disclosures (read before judging the deployment):**
+  - This VM has no public IP (CGNAT) and no Docker, so miners/validator run
+    on one host. The chain **rejected 127.0.0.1 as an axon IP**, so the
+    served axon address is the VM's LAN/CGNAT address `198.19.0.2` — it is
+    **not reachable from the public internet**. The subnet is live on testnet
+    (NetUID + weights work), but all nodes are on one host.
+  - `api.binance.com` is geo-blocked from this VM (HTTP 451), so the
+    momentum model falls back to the base rate here; the ensemble still
+    differentiates miners via per-hotkey blend weights + conviction. From a
+    location with Binance access, momentum activates with no code change.
 
 ## Roadmap
 
 - **Week 1 (8–14 Dec)**: feasibility (done, see above) + **subnet registration**
   once test TAO lands (target 14 Dec — new subnets take ~1 week to activate).
+  **Done early: registered + activated 6 Dec (NetUID 675, delay was 0).**
 - **Week 2–3 (15–28 Dec)**: real forecasting models, question bank +
   resolution oracles, on-chain weight setting, dashboard.
+  **Done 6 Dec (v0.2.0): ensemble models, oracle, commit-reveal, on-chain
+  weights committed, dashboard, 51/51 tests.**
 - **Week 4 (29 Dec–5 Jan)**: 1 validator + 3 miners live on testnet, live
-  forecast/score history for the demo.
+  forecast/score history for the demo. **Neurons + axons already live;
+  remaining: keep the loop running and collect real (non-mock) resolutions.**
 - **Week 5 (6–10 Jan)**: demo video, pitch, docs, submit (buffer 2 days).
 
 ## Testnet only
